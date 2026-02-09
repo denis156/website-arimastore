@@ -21,7 +21,12 @@ useHead({
   title: service.value
     ? `${service.value.name} - Layanan Arima Store`
     : "Layanan Tidak Ditemukan",
-  description: service.value?.description,
+  meta: [
+    {
+      name: "description",
+      content: service.value?.description,
+    },
+  ],
 });
 
 const formatCurrency = (value: number) => {
