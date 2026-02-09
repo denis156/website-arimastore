@@ -1,0 +1,6 @@
+export type { ProductImage, ProductSpecification, ProductVariant, Condition, Product } from './product'
+export type { Category } from './category'
+export type { Store, Branch, OperatingHours, SocialMedia } from './store'
+export type { Staff } from './staff'
+export type { Testimonial } from './testimonial'
+export type { Service } from './service'
